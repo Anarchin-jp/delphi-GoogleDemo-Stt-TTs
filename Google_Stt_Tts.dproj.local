@@ -1,0 +1,19 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<BorlandProject>
+	<Transactions>
+    <Transaction>2026/02/12 17:01:20.000.383,=C:\Users\dev\Desktop\delphi-google-speech-to-text-main\hbGoogleDemo\TextToSpeech.pas</Transaction>
+    <Transaction>2026/02/13 09:49:54.000.337,=C:\Users\dev\Desktop\delphi-google-speech-to-text-main\hbGoogleDemo\Unit1.pas</Transaction>
+    <Transaction>2026/02/13 09:50:04.000.258,C:\Users\dev\Desktop\delphi-google-speech-to-text-main\hbGoogleDemo\SpeechToText.pas=C:\Users\dev\Desktop\delphi-google-speech-to-text-main\hbGoogleDemo\Unit1.pas</Transaction>
+    <Transaction>2026/02/13 10:22:14.000.415,=C:\Users\dev\Desktop\delphi-google-speech-to-text-main\hbGoogleDemo\Unit1.pas</Transaction>
+    <Transaction>2026/02/13 10:35:05.000.352,=C:\Users\dev\Desktop\delphi-google-speech-to-text-main\hbGoogleDemo\Unit2.pas</Transaction>
+    <Transaction>2026/02/13 10:35:15.000.087,C:\Users\dev\Desktop\delphi-google-speech-to-text-main\hbGoogleDemo\CircleUtils.pas=C:\Users\dev\Desktop\delphi-google-speech-to-text-main\hbGoogleDemo\Unit2.pas</Transaction>
+    <Transaction>2026/02/13 10:47:25.000.508,C:\Users\dev\Desktop\delphi-google-speech-to-text-main\hbGoogleDemo\CircleUtils.pas=</Transaction>
+    <Transaction>2026/02/13 10:48:29.000.259,=C:\Users\dev\Desktop\delphi-google-speech-to-text-main\hbGoogleDemo\AudioRecorder.pas</Transaction>
+    <Transaction>2026/02/16 11:12:46.000.708,=C:\Users\dev\Desktop\delphi-google-speech-to-text-main\hbGoogleDemo\VoiceDisplayApi.pas</Transaction>
+    <Transaction>2026/02/16 16:03:47.000.105,=C:\Users\dev\Desktop\delphi-google-speech-to-text-main\hbGoogleDemo\Unit2.pas</Transaction>
+    <Transaction>2026/02/16 16:04:02.000.083,C:\Users\dev\Desktop\delphi-google-speech-to-text-main\hbGoogleDemo\MicVadRecorder.pas=C:\Users\dev\Desktop\delphi-google-speech-to-text-main\hbGoogleDemo\Unit2.pas</Transaction>
+    <Transaction>2026/02/27 09:42:56.000.964,C:\study\hbGoogleDemo\AudioRecorder.pas=</Transaction>
+    <Transaction>2026/02/27 11:57:01.000.964,C:\study\hbGoogleDemo\Unit1.pas=</Transaction>
+    <Transaction>2026/02/27 12:10:54.264,C:\study\hbGoogleDemo\Google_Stt_Tts.dproj=C:\study\hbGoogleDemo\hbGoogleDemo.dproj</Transaction>
+  </Transactions>
+</BorlandProject>
